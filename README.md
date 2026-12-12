@@ -16,20 +16,21 @@ Ik maak zelf cosplay props, zoals 3D-geprinte wapens. Op dit moment heb ik geen 
 
 ## Kernfeatures (versie 1)
 
+- [ ] **Homepage met totaaloverzicht**: alle cosplays in één oogopslag, met hoe ver ze zijn en welke klaar zijn
 - [ ] **Kostuums aanmaken**: naam, personage, deadline (bijvoorbeeld een con) en een sfeerfoto
 - [ ] **Onderdelenboom**: een kostuum opdelen in onderdelen en subonderdelen (zwaard → kling, gevest, ...)
-- [ ] **Materialen en kosten**: filament (gram), verf, foam en prijs per onderdeel; totalen tellen automatisch op naar het kostuum
+- [ ] **3D-printlijst**: per onderdeel wat er geprint moet worden en hoe (bestand, filament, instellingen)
 - [ ] **Status per onderdeel**: idee → printen → schuren → verven → klaar
-- [ ] **Voortgangsfeed**: foto's met een korte notitie, op datum
+- [ ] **Con-kalender**: cons, deadlines en fotoshoots, zodat je ziet wanneer wat af moet zijn
 
-**Later misschien:** printtijdcalculator per printer, con-aftelklok.
+**Later misschien:** materialen en kosten per onderdeel, fotolijst, questlog met XP.
 
 ## Ontwerppatronen
 
 | Patroon | Rol | Waar in de app |
 | --- | --- | --- |
 | **Composite** | Hoofdpatroon | Kostuum → onderdeel → subonderdeel. Kosten en tijd tellen vanzelf op door de boom. |
-| **State** | Tweede patroon | Status per onderdeel, met alleen geldige overgangen (via `useReducer`). |
+| **State** | Tweede patroon | Status per onderdeel, met alleen geldige overgangen. |
 
 Overwogen maar (nog) niet gekozen: Observer, Strategy, Factory Method. De volledige afweging staat in de [devlog](docs/devlog).
 
@@ -39,7 +40,14 @@ Inspiratie: **OCTANE MOUNTAIN**, de interactieve albumsite voor *OCTANE* van Don
 
 - Donkere interface met één felle accentkleur per kostuum
 - Elk kostuum voelt als een eigen "wereld" met sfeerfoto en kleuren
-- Voortgang als **explosietekening**: de prop uit elkaar getrokken, klare onderdelen schuiven terug op hun plek (gekozen uit de Crazy 8)
+
+## Crazy 8
+
+Uitdaging: *hoe houd ik overzicht over mijn cosplay builds, van eerste onderdeel tot de con?*
+
+Gekozen ideeën: **totaaloverzicht (2)**, **3D-printlijst (3)** en **con-kalender (8)**, samengebracht op de homepage. Als cosplayer vind ik het lastig om bij te houden hoe ver een cosplay is en om deadlines te halen.
+
+![Crazy 8 schetsen](docs/crazy8/crazy8.jpg)
 
 ## Tech stack
 
@@ -61,8 +69,9 @@ npm run dev
 
 - [x] Brainstorm app-ideeën en patronen
 - [x] Kernfeatures en patroonkeuze vastleggen
-- [ ] Crazy 8 uitvoeren met timer en schetsen fotograferen
-- [ ] Wireframes van het kostuumoverzicht en de onderdelenboom
+- [x] Crazy 8 uitvoeren met timer en schetsen fotograferen
+- [ ] Crazy 8 bespreken met klasgenoten
+- [ ] Wireframes van de homepage, onderdelenboom en con-kalender
 - [ ] React-project opzetten
 - [ ] Donker thema en accentkleur per kostuum
 - [ ] Composite-boom voor onderdelen bouwen
@@ -73,6 +82,7 @@ npm run dev
 
 - Devlog #1 — Brainstorm
 - Devlog #2 — Idee, inspiratie, patronen en Crazy 8
+- Devlog #3 — Crazy 8 uitgevoerd
 
 ## Auteur
 
